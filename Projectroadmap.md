@@ -4,7 +4,7 @@
 - [x] Create the project repository
 - [x] Review and try to run an existing Python codebase related to the project
 - [x] Record what parts could help and what parts would not fit
-- [ ] Plan the main game features
+- [x] Plan the main game features
 
 ## Planned Game Features
 
