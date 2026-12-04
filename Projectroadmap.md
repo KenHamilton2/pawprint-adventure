@@ -6,9 +6,14 @@
 - [x] Record what parts could help and what parts would not fit
 - [ ] Plan the main game features
 
-## Codebase Review
+## Planned Game Features
 
-## Existing Python Codebase Review
+- Show an introduction and explain the goal.
+- Let the player explore a small map, such as home, the park, and the shelter.
+- Give the player paw-print clues at each location.
+- Let the player collect and use an item to get past an obstacle.
+- End the game when the player finds the pet and brings it home.
+## Python Codebase Review
 
 - **Repository:** `sebastian-ahmed/adventure_game`
 - **Files reviewed:** `README.md`, `game.py`, and `levels.json`
