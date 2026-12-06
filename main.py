@@ -8,15 +8,20 @@ def start_game():
 
     inventory = []
     treat_available = True
+    dog_distracted = False
 
     while True:
-        action = input("Type look, take treat, inventory, or quit: ").strip().lower()
+        action = input(
+            "Type look, take treat, use treat, inventory, or quit: "
+        ).strip().lower()
 
         if action == "look":
-            if treat_available:
-                print("You see paw prints leading outside and a treat on the floor.")
+            if dog_distracted:
+                print("The dog is distracted. The paw prints lead down the path.")
+            elif treat_available:
+                print("Paw prints lead outside. A dog blocks the path, and you see a treat on the floor.")
             else:
-                print("You see paw prints leading outside.")
+                print("Paw prints lead outside, but the dog is still blocking the path.")
 
         elif action in ("take treat", "get treat"):
             if treat_available:
@@ -25,6 +30,16 @@ def start_game():
                 print("You picked up the treat.")
             else:
                 print("You already picked up the treat.")
+
+        elif action in ("use treat", "use the treat"):
+            if dog_distracted:
+                print("The dog is already distracted. The path is clear.")
+            elif "treat" in inventory:
+                inventory.remove("treat")
+                dog_distracted = True
+                print("You toss the treat to distract the dog. The path is clear!")
+            else:
+                print("You need to pick up the treat first.")
 
         elif action in ("inventory", "inv"):
             if inventory:
@@ -37,6 +52,7 @@ def start_game():
             break
 
         else:
-            print("I don't recognize that action. Type look, take treat, inventory, or quit.")
+            print("I don't recognize that action. Try look, take treat, use treat, inventory, or quit.")
+
 
 start_game()
