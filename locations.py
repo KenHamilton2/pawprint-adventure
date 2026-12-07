@@ -1,3 +1,4 @@
+
 locations = {
     "home": {
         "description": "You are at home. You see tiny paw prints leading toward the yard.",
